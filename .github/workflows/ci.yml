@@ -28,7 +28,11 @@ jobs:
         run: |
           pip install -r requirements.txt
           pip install "dvc[s3]==3.63.0" "pathspec<1"
-          pip install cml
+          # Installer le binaire CML officiel (pas le paquet pip cml qui est un autre projet)
+          curl -fsSL -o /usr/local/bin/cml \
+            https://github.com/iterative/cml/releases/download/v0.20.6/cml-linux-x64
+          chmod +x /usr/local/bin/cml
+          cml --version
 
       - name: Pull data and models with DVC
         run: dvc pull
