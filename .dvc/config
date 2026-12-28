@@ -1,0 +1,6 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = s3://mlops-dvc-oubraimikawtar-2026/dvc-storage
+    region = eu-central-003
+    endpointurl = https://s3.eu-central-003.backblazeb2.com
