@@ -52,4 +52,5 @@ jobs:
 
       - name: Publish CML report
         run: |
+          cat metrics.txt
           cml comment create metrics.txt
